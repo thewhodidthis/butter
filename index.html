@@ -6,63 +6,63 @@
     <title>butter.js</title>
     <script src="example.js" defer></script>
     <style>
+    html {
+      font: medium/normal sans-serif;
+      height: 100%;
+    }
+    body {
+      display: grid;
+      margin: 0;
+      min-height: 100%;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    p {
+      text-align: center;
+    }
+    canvas {
+      background: silver center/cover no-repeat;
+      display: block;
+    }
+    img {
+      height: auto;
+      vertical-align: middle;
+    }
+    canvas,
+    img {
+      object-fit: cover;
+      max-width: 100%;
+    }
+    figcaption {
+      margin: 0 2.25rem 0 0.75rem;
+    }
+    figure {
+      font-size: small;
+      margin: auto;
+    }
+    figure figure {
+      display: grid;
+      gap: 1px;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 1fr 1fr;
+    }
+    span {
+      background: silver;
+    }
+    @media (prefers-color-scheme: dark) {
       html {
-        font: medium/normal sans-serif;
-        height: 100%;
-      }
-      body {
-        display: grid;
-        margin: 0;
-        min-height: 100%;
+        background: #1e1e1e;
+        color: #efefef;
       }
       a {
         color: inherit;
-        text-decoration: none;
       }
-      a:hover {
-        text-decoration: underline;
-      }
-      p {
-        text-align: center;
-      }
-      canvas {
-        background: silver center/cover no-repeat;
-        display: block;
-      }
-      img {
-        height: auto;
-        vertical-align: middle;
-      }
-      canvas,
-      img {
-        object-fit: cover;
-        max-width: 100%;
-      }
-      figcaption {
-        margin: 0 2.25rem 0 0.75rem;
-      }
-      figure {
-        font-size: small;
-        margin: auto;
-      }
-      figure figure {
-        display: grid;
-        gap: 1px;
-        grid-template-columns: repeat(3, 1fr);
-        grid-template-rows: 1fr 1fr;
-      }
-      span {
-        background: silver;
-      }
-      @media (prefers-color-scheme: dark) {
-        html {
-          background: #1e1e1e;
-          color: #efefef;
-        }
-        a {
-          color: inherit;
-        }
-      }
+    }
     </style>
   </head>
   <body>
